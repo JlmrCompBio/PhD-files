@@ -1,0 +1,5 @@
+In case the ./config command of plumed hangs, it is probably because of a problem with mpi initialization.
+I could successfully solve it following the issue reported here:
+https://www.mail-archive.com/ubuntu-bugs@lists.ubuntu.com/msg6298824.html?utm_source=chatgpt.com
+Concretely, one needs to specify this environment variable:
+echo 'export HWLOC_COMPONENTS=-gl' >> ~/.bashrc
